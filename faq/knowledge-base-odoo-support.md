@@ -5,11 +5,11 @@ Source : https://restomax.odoo.com/odoo/knowledge (283 articles, workspace « �
 
 ## Back-office / caisse App (Restomax / Plug&Pos)
 - Toujours, après une modif BOW : **synchroniser la configuration vers la caisse** (et souvent redémarrer l'app) sinon rien n'est appliqué.
-- **Listes de prix** (art. 418) : créer dans BOW > Listes de prix (règle de remise ou prix manuels). Association aux articles : méthode recommandée **via RDM** ; Tools > Affectation par lot annoncé comme corrigé/opérationnel mais a renvoyé une erreur 400 le 27/11 sur KDEORGA. Tester en caisse après sync + redémarrage.
+- **Listes de prix** (art. 418) : créer dans BOW > Listes de prix (règle de remise ou prix manuels). Association aux articles : méthode recommandée **via RDM** ; Tools > Affectation par lot annoncé comme corrigé/opérationnel mais a renvoyé une erreur 400 le 27/11 sur organisation de démonstration. Tester en caisse après sync + redémarrage.
 - **Cashless** (art. 326) : 1) activer l'option dans le **journal** ; 2) BOW > Clients > Finance & comptabilité > Wallet cashless (ou sur la caisse dans la fiche client) ; 3) sur la caisse, activer le cashless et ajouter un **code-barres** créé au préalable ; 4) reboot caisse ; 5) sélectionner le client > Autres actions > Recharger cashless. Au paiement : bouton « Utiliser cashless ».
 - **Lier des propositions** : Settings > Tools > Lier des propositions (catégorie, articles, propositions + ordre).
 - **Ventilation de TVA sur propositions** : fiche article > Propositions > activer, puis sync.
-- **Menus** : il faut des **rangs** existants ; activer Menu dans l'onglet Rang de l'article sur la caisse, puis Gestion du menu (propositions par rang). La suite de la config menu se fait sur la tablette.
+- **Menus** : il faut des **rangs** existants ; activer Menu dans l'onglet Rang de l'article sur la caisse, puis client de démonstrationon du menu (propositions par rang). La suite de la config menu se fait sur la tablette.
 - **Droits utilisateurs** : Settings > POS > Utilisateur > Modèles. Pointage nécessite le **registre national** dans la fiche utilisateur si FDM.
 - **Envoi du Z / clôture par mail** : Paramètres > POS > Clôture (ou gestion de caisse) > activer l'envoi + adresses, puis sync.
 - **Entête / pied de ticket** : Settings > Store. **Logo ticket** : via RDM, fiche du store (PNG ~150-350 px).
@@ -41,7 +41,7 @@ Source : https://restomax.odoo.com/odoo/knowledge (283 articles, workspace « �
 
 ## Matériel / réseau
 - Ports à ouvrir (App) : ws-pos-02.plugandpos.com, activate.restomax.com, stockage Azure (80/443 + autres) ; Classic : 3050, 3051, 4899.
-- **Terminal Worldline Yomani** : caisse IP fixe (ex. 172.29.29.101), POS > terminal type Yomani port 9000 ; terminal : protocole ECR = CTEP, config caisse TCP/IP avec l'IP de la caisse, port 9000, SSL non.
+- **Terminal Worldline Yomani** : caisse IP fixe (ex. 192.168.1.100), POS > terminal type Yomani port 9000 ; terminal : protocole ECR = CTEP, config caisse TCP/IP avec l'IP de la caisse, port 9000, SSL non.
 - **Viva PAX A35** : Ethernet DHCP, app Viva Wallet POS, Support ECR/ERP actif ; test 1 €.
 - **Loyaltek** : Transhandler new-th.loyaltek.com port 5000 TLS1.2 ; n° de série dans la config terminal Restomax.
 - **Imprimante étiquettes** : TSC T200 203 DPI, IP fixe, POS > Imprimante étiquette ; formats 57-32-3 ou 76-51-3 ; calibrage Media > Calibration ; DLC via onglet DLC.

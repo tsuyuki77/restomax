@@ -1,6 +1,6 @@
-# Click & Collect dans le back-office (relevé le 03/12/2026 sur KDEORGA)
+# Click & Collect dans le back-office (relevé le 03/12/2026 sur organisation de démonstration)
 
-Exemple relevé : storefront 377 « KDE CLICK AND COLLECT » (KDEORGA), thème 512 « KDE - CLICK AND COLLECT », domaines kilian.order.restomax.com et kde-click-and-collect.order.restomax.com. Lecture seule.
+Exemple relevé : storefront 377 « KDE CLICK AND COLLECT » (organisation de démonstration), thème 512 « KDE - CLICK AND COLLECT », domaines exemple.order.restomax.com et demo-click-and-collect.order.restomax.com. Lecture seule.
 
 ## Menu Click & Collect (4 écrans)
 | Écran | URL | Rôle |
@@ -21,7 +21,7 @@ Exemple relevé : storefront 377 « KDE CLICK AND COLLECT » (KDEORGA), thème 5
    - Android : actif, nom, version minimale, URL store, fichier Firebase .json.
    - iOS : actif, nom, version minimale, URL store, fichier Firebase .plist ; Apple Store (team ID, key ID, issuer ID, clé API) ; connexion Apple.
    - (Mobile : demande des permissions spécifiques, sinon transmettre à la Web Team.)
-4. **Magasins** : ajouter un store (ex. KDEORGA), infos spécifiques C&C, liste de prix, Fulfilment (À emporter / Sur place / Livraison) + activer le paiement.
+4. **Magasins** : ajouter un store (ex. organisation de démonstration), infos spécifiques C&C, liste de prix, Fulfilment (À emporter / Sur place / Livraison) + activer le paiement.
 5. **Heures d'ouverture** : purement informatives (ex. KDE : lundi-vendredi 08:00-20:00, week-end fermé).
 6. **Analytics/Tracking** : Google Analytics, Google Tag Manager, Facebook app ID + pixel.
 Boutons : Annuler / Enregistrer / Enregistrer et fermer.
@@ -33,7 +33,7 @@ Onglets Configuration / Exceptions / Vacances / Agenda. Paramètres : durée du 
 « Créer un nouveau profil » : **Mollie** (clé API, activer, profil par défaut), **Viva Wallet** (config auto via Merchant ID du terminal, ou ancienne méthode redirection + webhooks), **Yavin**. Puis sélectionner le profil dans Magasins > Fulfilment.
 
 ## Domaine personnalisé (FAQ CRM)
-DNS chez le client : A → 20.54.151.82 ; TXT asuid.<domaine> → clé de validation (voir FAQ « Configurer un domaine pour Click & Collect ») ; domaine racine : + CNAME www. Puis saisir le domaine dans Canaux > Web et Enregistrer (erreur = DNS pas encore correct).
+DNS chez le client : A → [IP publique Click & Collect à confirmer] ; TXT asuid.<domaine> → clé de validation (voir FAQ « Configurer un domaine pour Click & Collect ») ; domaine racine : + CNAME www. Puis saisir le domaine dans Canaux > Web et Enregistrer (erreur = DNS pas encore correct).
 
 ## Côté caisse (rappel)
 Téléchargement auto des commandes (POS > Commandes) + « télécharger avant clôture » (store), puis synchro.

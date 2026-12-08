@@ -140,7 +140,7 @@ Commandes fournisseur
 Actions de correction
 Vous disposez d’une vue rapide et complète du stock avant toute modification.
 Bénéfices
-Gestion des stocks directement depuis la caisse.
+client de démonstrationon des stocks directement depuis la caisse.
 Gain de temps pour les équipes.
 Ajustement rapide en cas de rupture, de casse ou de réapprovisionnement.
 Meilleure visibilité sur le stock réel.
@@ -204,7 +204,7 @@ Activer la gestion de l’arrondi de caisse
 Bonjour à toutes et à tous ! Ce module vous montre comment activer et utiliser la gestion de l’arrondi sur votre système de caisse.
 Activation
 Ouvrez Paramètres → Entité.
-Recherchez l’option Gestion d’arrondi.
+Recherchez l’option client de démonstrationon d’arrondi.
 Activez cette option.
 Cliquez sur Sauvegarder.
 L’arrondi est désormais actif.
@@ -789,7 +789,7 @@ N’enregistrez pas ce gain comme une vente : il n’y a ni vente, ni chiffre d
 À retenir
 Pas de ticket de vente.
 Pas de TVA.
-Gestion uniquement via le terminal FDJ.
+client de démonstrationon uniquement via le terminal FDJ.
 Modèle de réponse par e-mail
 Bonsoir,
 Si vous devez effectuer des remboursements liés à la FDJ, il est préférable d’utiliser le logiciel dédié pour conserver une comptabilité claire.
@@ -945,7 +945,7 @@ Le plan de salle est une représentation virtuelle de votre restaurant. Indispen
 À quoi sert le plan de salle ?
 Il permet de visualiser l’agencement des tables, d’attribuer des zones aux serveurs, de suivre les statuts des tables et bien plus encore.
 Fonctionnalités clés
-Gestion par serveur : les tables attribuées à Loïc ou à David, par exemple, sont différenciées.
+client de démonstrationon par serveur : les tables attribuées à Loïc ou à David, par exemple, sont différenciées.
 Suivi des couverts : saisissez le nombre de couverts à chaque prise de table.
 Consommations par table : visualisez les articles commandés et leur statut.
 Vue personnalisable
@@ -1143,7 +1143,7 @@ Allez dans l’onglet Rang.
 Activez l’option Menu.
 Ajoutez les rangs souhaités. Exemples : Entrée, Plat, Dessert, Boisson.
 Accéder à la gestion du menu
-Cliquez sur Gestion du menu.
+Cliquez sur client de démonstrationon du menu.
 Sélectionnez le rang à configurer.
 Ajoutez les articles dans les propositions du rang.
 Rang Entrée : Salade, Soupe.
@@ -1161,7 +1161,7 @@ Vous évitez de refaire 10 menus un par un.
 Résumé express
 Activez Menu dans l’onglet Rang.
 Ajoutez les rangs.
-Ouvrez Gestion du menu.
+Ouvrez client de démonstrationon du menu.
 Ajoutez les articles par rang.
 Bonus BOW : créer un menu
 Prérequis important
@@ -1542,19 +1542,19 @@ Configuration réseau requise
 Dans un environnement réseau sécurisé, comme un réseau d’entreprise ou un réseau protégé par un pare-feu, autorisez l’accès aux destinations suivantes pour assurer les téléversements et l’activation des systèmes.
 1. Serveur principal POS
 URL : ws-pos-02.plugandpos.com
-IP : 20.105.224.5
+IP : [adresse IP publique à confirmer]
 Ports à ouvrir :
 80/tcp (HTTP)
 443/tcp (HTTPS)
 2. Serveur de licence
 URL : activate.restomax.com
-IP : 20.50.2.80
+IP : [adresse IP publique à confirmer]
 Ports à ouvrir :
 80/tcp (HTTP)
 443/tcp (HTTPS)
 3. Stockage Azure : téléversements et synchronisation
 URL : advpeuwrdmsa.blob.core.windows.net
-IP : 52.239.143.4
+IP : [adresse IP publique à confirmer]
 Ports à ouvrir :
 22/tcp
 80/tcp (HTTP)
@@ -1664,7 +1664,7 @@ Général
 Droit	Fonction
 Utilisateur caisse	Utiliser Restomax app en caisse. Sans ce droit, l’utilisateur n’apparaît ni dans la pointeuse, ni par badge, ni par code PIN. Retrouvez-le avec Tous dans Paramètres > Utilisateurs.
 Paramètres	Ouvrir Paramètres.
-Gestion articles
+client de démonstrationon articles
 Droit	Fonction
 Visualiser articles	Rechercher avec Chercher ; accéder à Articles et Menu dans les paramètres.
 Modifier articles	Modifier une fiche, y compris par appui long sur un bouton de matrice.
@@ -1678,13 +1678,13 @@ Droit	Fonction
 Voir en caisse	Afficher les articles exceptionnels en vente.
 Voir le stock et le prix d'achat	Voir leur stock et leur prix d’achat.
 Ajouter dans un document de vente	Ajouter un article exceptionnel dans une vente.
-Gestion clients
+client de démonstrationon clients
 Droit	Fonction
 Visualiser clients	Accéder à Choisir client en vente et à Clients dans les paramètres.
 Modifier clients	Modifier une fiche client.
 Créer clients	Créer un client, notamment avec Créer nouveau client dans Autres actions.
 Changer code client	Ajouter ou changer le code-barres client, carte de fidélité ou badge NFC, avec Ajouter ou Changer dans sa fiche. Sans ce droit, le code reste visible, mais non modifiable.
-Gestion utilisateurs
+client de démonstrationon utilisateurs
 Droit	Fonction
 Créer utilisateurs	Créer des utilisateurs et templates. Autorise aussi l’ajout dans plusieurs listes des paramètres : propositions, imprimantes, catégories, unités de mesure et tags.
 Modifier utilisateurs	Modifier les fiches, droits et templates existants.
@@ -1718,9 +1718,9 @@ Créer une commande	Nouvelle commande / Ajouter.
 Editer une commande	Modifier une commande.
 Transférer une commande	Transfert préparation et Transfert et payer.
 Permettre commande sans disponibilité de slot	Continuer sans choisir de créneau horaire.
-Gestion de caisse
+client de démonstrationon de caisse
 Droit	Fonction
-Gestion ventes caisse	Ouvrir la gestion de caisse depuis la vente.
+client de démonstrationon ventes caisse	Ouvrir la gestion de caisse depuis la vente.
 Visualiser toutes les ventes	Voir les rapports financiers, les ventes de tous les employés et l’historique.
 Visualiser mes ventes	Voir seulement ses ventes.
 Cloture caisse	Clôturer la caisse, rapport Z.
@@ -1728,15 +1728,15 @@ Impression rapport Z	Imprimer le rapport Z global.
 Ouverture tiroir caisse	Ouvrir tiroir caisse dans Autres actions.
 Permettre entrée caisse	Entrée Cash ajoute de l’argent au tiroir.
 Permettre sortie caisse	Cash out retire de l’argent du tiroir.
-Gestion des services employé	Consulter les heures pointées dans Shifts, dans les paramètres.
-Gestion de table
+client de démonstrationon des services employé	Consulter les heures pointées dans Shifts, dans les paramètres.
+client de démonstrationon de table
 Droit	Fonction
 Vendre sans table	Pas de table. Sinon, une table est obligatoire.
 Edition table	Modifier le plan de salle.
 Transfert de table	Transférer une table ou des lignes vers une autre table.
 Débloquer des tables	Déverrouiller une table ouverte par un autre utilisateur.
 Assigner des tables à d'autres personnes	Confier une table à un autre utilisateur.
-Gestion de stock
+client de démonstrationon de stock
 Droit	Fonction
 Correction de stock	Rentrée et sortie de stock corrige le stock d’un article.
 Création document de mouvement de stock	Transférer du stock entre Stores.
@@ -1749,14 +1749,14 @@ Droits techniques
 À réserver au support Restomax.
 Droit	Fonction
 Remove database	Importer une base de données.
-Gestion de la base de données	Base de données dans les paramètres.
+client de démonstrationon de la base de données	Base de données dans les paramètres.
 Définir les profils de l’équipe
 Créez ces quatre templates, puis adaptez-les à votre établissement. Chaque profil reprend les droits du précédent.
 Profil	À activer	À laisser désactivé
 Serveur	Utilisateur caisse, Accès à l'écran de vente, Visualiser articles, Visualiser clients, Vente : Mise en attente, Autres actions, Transfert de table.	Remise, Changer prix, Annuler vente, remboursements, remises et retours sans raison.
-Caissier	Visualiser mes ventes, Ouverture tiroir caisse, Gestion ventes caisse, Créer clients, Split paiement.	Cloture caisse, entrées et sorties de caisse, Annuler vente, Réencaissement.
+Caissier	Visualiser mes ventes, Ouverture tiroir caisse, client de démonstrationon ventes caisse, Créer clients, Split paiement.	Cloture caisse, entrées et sorties de caisse, Annuler vente, Réencaissement.
 Responsable	Remise, Changer prix, Annuler vente, annulation de ligne après envoi et après proforma, Réencaissement, remboursements, Visualiser toutes les ventes, Cloture caisse, entrées et sorties de caisse, déblocage et assignation de tables, Liste de prix, Modifier clients.	Paramètres, gestion des utilisateurs, droits techniques.
-Administrateur	Paramètres, création et modification d’utilisateurs et d’articles, Edition des matrices, Edition table, Correction de stock, Gestion des services employé, Activation Click&Collect.	Droits techniques, réservés au support.
+Administrateur	Paramètres, création et modification d’utilisateurs et d’articles, Edition des matrices, Edition table, Correction de stock, client de démonstrationon des services employé, Activation Click&Collect.	Droits techniques, réservés au support.
 Prévoyez un compte et un code PIN par employé pour tracer les ventes et annulations.
 Gérez les droits par templates plutôt qu’individuellement.
 Réservez Cloture caisse, Annuler vente, Réencaissement et les remboursements aux responsables.
@@ -1931,7 +1931,7 @@ Mot de passe : votre mot de passe.
 _FAQ · Publié · HQ + tous les partenaires_
 Configurez la caisse et le terminal sur le même réseau, puis vérifiez la communication et le paiement.
 Sur la caisse
-Fixez l’adresse IP selon les standards réseau : 172.29.29.101 pour une seule caisse.
+Fixez l’adresse IP selon les standards réseau : 192.168.1.100 pour une seule caisse.
 Ouvrez les paramètres de la caisse, zone POS.
 Ouvrez la configuration du terminal de paiement.
 Choisissez le type Yomani.
@@ -1981,7 +1981,7 @@ Si le terminal indique « lire carte », effectuez un test.
 _FAQ · Publié · Public_
 Configurez la caisse et le terminal Yomani sur le même réseau. La procédure décrit les paramètres de communication et les vérifications en cas de problème.
 Configuration sur la caisse
-Fixez l’adresse IP de la caisse selon les standards réseau : 172.29.29.101 si vous avez une seule caisse.
+Fixez l’adresse IP de la caisse selon les standards réseau : 192.168.1.100 si vous avez une seule caisse.
 Ouvrez les paramètres de la caisse.
 Accédez à la zone POS.
 Ouvrez l’option de configuration du terminal de paiement.
@@ -2008,7 +2008,7 @@ Appuyez sur MODIFIER.
 Sélectionnez TCP/IP.
 Appuyez sur OK.
 Appuyez sur OK en laissant le champ TCP CONFIGURATION CLIENT vide.
-Saisissez l’adresse IP de votre caisse en 4 étapes. L’exemple utilise 172.29.29.101.
+Saisissez l’adresse IP de votre caisse en 4 étapes. L’exemple utilise 192.168.1.100.
 Saisissez 172.
 Appuyez sur OK.
 Saisissez 29.
@@ -2198,7 +2198,7 @@ Donner l’accès à un utilisateur
 Pour rendre le bouton Tiroir caisse visible :
 Ouvrez Paramètres → Utilisateur.
 Sélectionnez l’utilisateur concerné.
-Activez le droit Gestion vente caisse.
+Activez le droit client de démonstrationon vente caisse.
 Cliquez sur Sauvegarder.
 Sans ce droit, le bouton ne s’affiche pas pour l’utilisateur.
 Résultat
@@ -2489,7 +2489,7 @@ Prix variable, défini à la vente.
 Quantité variable, pour les articles vendus au poids.
 Codes-barres, pratiques pour les magasins.
 Bons de préparation, pour la cuisine ou le bar.
-Gestion du stock.
+client de démonstrationon du stock.
 Pour en savoir plus, consultez les autres vidéos disponibles sur le site.
 
 ### Créer un article à poids variable
@@ -3131,7 +3131,7 @@ Prérequis
 Des connaissances en SQL sont nécessaires.
 Se connecter chez le client
 Connectez-vous au réseau Advensys.
-Ouvrez https://connectwise.pairidaiza.eu/.
+Ouvrez https://[hôte ConnectWise du client]/.
 Actuellement, seules 2 personnes disposent d’un accès :
 SHU (team pink)
 GSE (team red)
@@ -3201,7 +3201,7 @@ Vous pouvez autoriser ou interdire l’accès à ces fonctions.
 Ouvrez Paramètres.
 Ouvrez Utilisateur.
 Sélectionnez l’utilisateur à modifier.
-Dans les droits, section Gestion de caisse, activez ou désactivez Permettre entrée caisse.
+Dans les droits, section client de démonstrationon de caisse, activez ou désactivez Permettre entrée caisse.
 Activez ou désactivez Permettre sortie caisse.
 Cliquez sur Sauvegarder.
 Si ces droits sont désactivés, l’utilisateur ne voit plus les options Entrée cash ou Cash out dans Autre action.
@@ -3345,7 +3345,7 @@ SELECT
  || CASE WHEN (a.flags / 262144 - a.flags / 524288 * 2) = 1 THEN 'Non Food, ' ELSE '' END
  || CASE WHEN (a.flags / 524288 - a.flags / 1048576 * 2) = 1 THEN 'Contrôle IN/OUT, ' ELSE '' END
  || CASE WHEN (a.flags / 1048576 - a.flags / 2097152 * 2) = 1 THEN 'Menu Forfait Candidat, ' ELSE '' END
- || CASE WHEN (a.flags / 2097152 - a.flags / 4194304 * 2) = 1 THEN 'Gestion de Stock, ' ELSE '' END
+ || CASE WHEN (a.flags / 2097152 - a.flags / 4194304 * 2) = 1 THEN 'client de démonstrationon de Stock, ' ELSE '' END
  || CASE WHEN (a.flags / 4194304 - a.flags / 8388608 * 2) = 1 THEN 'Reassort, ' ELSE '' END
  || CASE WHEN (a.flags / 8388608 - a.flags / 16777216 * 2) = 1 THEN 'Blocage Auto, ' ELSE '' END
  || CASE WHEN (a.flags / 16777216 - a.flags / 33554432 * 2) = 1 THEN 'Au Centimètre, ' ELSE '' END
@@ -3408,7 +3408,7 @@ SELECT
  || CASE WHEN (a.flags / 262144 - a.flags / 524288 * 2) = 1 THEN 'Non Food, ' ELSE '' END
  || CASE WHEN (a.flags / 524288 - a.flags / 1048576 * 2) = 1 THEN 'Contrôle IN/OUT, ' ELSE '' END
  || CASE WHEN (a.flags / 1048576 - a.flags / 2097152 * 2) = 1 THEN 'Menu Forfait Candidat, ' ELSE '' END
- || CASE WHEN (a.flags / 2097152 - a.flags / 4194304 * 2) = 1 THEN 'Gestion de Stock, ' ELSE '' END
+ || CASE WHEN (a.flags / 2097152 - a.flags / 4194304 * 2) = 1 THEN 'client de démonstrationon de Stock, ' ELSE '' END
  || CASE WHEN (a.flags / 4194304 - a.flags / 8388608 * 2) = 1 THEN 'Reassort, ' ELSE '' END
  || CASE WHEN (a.flags / 8388608 - a.flags / 16777216 * 2) = 1 THEN 'Blocage Auto, ' ELSE '' END
  || CASE WHEN (a.flags / 16777216 - a.flags / 33554432 * 2) = 1 THEN 'Au Centimètre, ' ELSE '' END
@@ -4044,13 +4044,13 @@ Multi-Store : partage des données entre plusieurs sites via un serveur central
 Modules : configuration des modules.
 Services : configuration des horaires, avec passage automatique entre les périodes.
 Devise : définition de la devise utilisée et conversion si le mode multidevise est activé.
-1.2 Gestion des postes
+1.2 client de démonstrationon des postes
 Hiérarchie des postes.
 Affectation des appareils.
 Configuration des périphériques.
 Réglage des restrictions : paramètres et restrictions propres à chaque poste.
 Configuration de l’accès aux tables par poste.
-2. Gestion des utilisateurs et des droits
+2. client de démonstrationon des utilisateurs et des droits
 2.1 Hiérarchie des rôles
 Staff
 Manager
@@ -4061,7 +4061,7 @@ Clerk : limité à la configuration des clients, sans droit de saisir des artic
 Identification par code PIN : votre mot de passe, alphanumérique, sans limite de caractères.
 Authentification par badge RFID : activation possible selon le matériel.
 Audit et journaux détaillés : toutes les actions des utilisateurs sont enregistrées et accessibles dans la piste d’audit.
-3. Gestion des articles et des stocks
+3. client de démonstrationon des articles et des stocks
 3.1 Classification des articles
 Hiérarchie des catégories : jusqu’à 4 niveaux.
 Groupes d’articles : rapports avancés et regroupements, par exemple les produits d’un même fournisseur.
@@ -4074,10 +4074,10 @@ Messages (+, -, simples, liés).
 Articles multiplicateurs (quantité, prix, etc.).
 Menus.
 3.2 Modificateurs et options
-Gestion dynamique des suppléments et des remises.
+client de démonstrationon dynamique des suppléments et des remises.
 Messages de type indicateur : contraintes propres aux articles, par exemple l’ajout obligatoire d’un indicateur sur certains articles.
-Gestion des niveaux de préparation et des priorités.
-3.3 Gestion des stocks
+client de démonstrationon des niveaux de préparation et des priorités.
+3.3 client de démonstrationon des stocks
 Mini-stock : suivi des articles sans transformation.
 Stock de service : saisie manuelle des quantités au début du service.
 Contenants et unités de mesure :
@@ -4090,9 +4090,9 @@ Définition des priorités d’impression :
 Par poste.
 Par table.
 Par poste et par table combinés.
-Gestion d’imprimantes virtuelles pour un routage intelligent des commandes.
+client de démonstrationon d’imprimantes virtuelles pour un routage intelligent des commandes.
 Destinations logiques multiples : impression simultanée à plusieurs endroits, par exemple au bar et en cuisine.
-4.2 Gestion des files d’attente et des pannes
+4.2 client de démonstrationon des files d’attente et des pannes
 Impression différée si l’imprimante est occupée.
 Redirection automatique en cas d’échec d’impression.
 Notification sur les tickets en cas de retard.
@@ -4115,7 +4115,7 @@ Suppression des données après export.
 Corrections de données limitées à la suppression d’opérations entières.
 6.2 Restrictions et accès
 Visibilité des rapports selon les droits définis.
-Gestion avancée des exports comptables.
+client de démonstrationon avancée des exports comptables.
 Points fonctionnels manquants, à trier ou à regrouper
 Rapports
 Bande de contrôle – Visu.
@@ -4137,7 +4137,7 @@ Comptes clients
 Comptes clients parents-enfants.
 Import des abonnements annuels des clubs.
 Exonération de TVA activée par entité : devrait-elle être définie par client ? Exemples : clients de la Commission, ventes diplomatiques.
-Gestion du Z employé
+client de démonstrationon du Z employé
 Accès réservé au manager pour les tables, les postes et les paiements ; articles à titre exceptionnel.
 Propriété des tables : droits sur les additions ou le paiement uniquement pour le propriétaire.
 Manager sans manipulation d’espèces (« advanced supermario »).
@@ -4148,7 +4148,7 @@ Outils du plan de salle : alignement, taille des tables, formes de tables en 2D
 Configuration des modes de consommation.
 Définition de différents flux opérationnels, par exemple gestion et pertes.
 Liste de prix par table plutôt que par zone.
-Gestion de plusieurs types de flux et de tarifs par zone, par exemple café au comptoir ou en terrasse.
+client de démonstrationon de plusieurs types de flux et de tarifs par zone, par exemple café au comptoir ou en terrasse.
 Actions à l’ouverture d’une table ou d’une opération :
 Demander le client, le nom, le téléphone, etc.
 Imposer le client.
@@ -4180,7 +4180,7 @@ Le nouveau module propose 3 modes :
 Par ligne : le partage standard permet de sélectionner les articles pour générer une addition sur un nouveau ticket.
 En parts égales : générez des tickets de même valeur, par exemple selon le nombre de convives.
 Par montant : définissez manuellement un montant à payer, avec une aide au calcul.
-Pour en savoir plus, consultez Gestion du split bill / addition séparée.
+Pour en savoir plus, consultez client de démonstrationon du split bill / addition séparée.
 Apparence des modes de consommation
 Choisissez leur affichage à l’encaissement sur toutes les caisses du Store.
 Vous pouvez utiliser les différents boutons de consommation, affichés par défaut.
@@ -4404,7 +4404,7 @@ Tickets cashless dans le compte client : les tickets d’alimentation et de con
 Redemande du type de consommation sur le SMARTKIOSK : une nouvelle option permet de redemander le type de consommation, par exemple sur place, à emporter ou livraison, à deux moments :
 Au démarrage de la borne.
 Lors du checkout.
-Gestion des commandes : rapport d’impression du résumé des articles : un rapport résume la liste des articles en commande pour faciliter la gestion et le suivi des impressions en cuisine.
+client de démonstrationon des commandes : rapport d’impression du résumé des articles : un rapport résume la liste des articles en commande pour faciliter la gestion et le suivi des impressions en cuisine.
 Déploiement simplifié du SMARTKIOSK : lors du déploiement, vous pouvez créer automatiquement :
 Une nouvelle organisation.
 Une nouvelle entité.
@@ -4424,7 +4424,7 @@ Principales nouveautés de la caisse Restomax 2.4.20
 Intégration des Happy Hours avec les listes de prix.
 Impression d’une liste d’articles sur étiquettes depuis la page des commandes.
 Mode sombre (Dark Mode) pour le POS.
-Gestion des permissions utilisateurs pour accéder à l’écran de vente.
+client de démonstrationon des permissions utilisateurs pour accéder à l’écran de vente.
 Nouveau sélecteur de couleurs avancé pour les boutons de matrice.
 Fonctionnalités supplémentaires :
 Amélioration des performances du pointage.
@@ -4858,10 +4858,10 @@ Principales nouveautés de la caisse
 Kitchen max online permet de gérer plusieurs Stores.
 Remboursement d’un document négatif sur un compte Cashless.
 Numéros de ticket : les identifiants (#) des commandes et des ventes sont réduits et simplifiés à 2, 3 ou 4 chiffres.
-Gestion des tables sur mobile : pincer pour zoomer, dézoomer et déplacer la vue.
+client de démonstrationon des tables sur mobile : pincer pour zoomer, dézoomer et déplacer la vue.
 Transfert automatique des commandes payées dans le tiroir-caisse.
 Envoi des bons de préparation avant paiement et envoi partiel sans quitter l’opération en cours.
-Gestion des cautions et des vidanges.
+client de démonstrationon des cautions et des vidanges.
 Comptage de caisse lié à l’intégration Glory.
 Noms de table fixes ou temporaires.
 Réglage de la taille des rangs imprimés sur les bons de préparation, par sortie d’impression.
@@ -4878,7 +4878,7 @@ Le montant total du ticket doit être négatif.
 Numérotation à 2, 3 ou 4 chiffres
 Choisissez la longueur des numéros de ticket pour tout votre écosystème : caisse, borne, click&collect, tv screen et buzzer app.
 Ce paramètre est disponible dans le Store.
-Gestion des tables sur mobile
+client de démonstrationon des tables sur mobile
 Pincez pour zoomer, dézoomer et déplacer la vue.
 Transfert automatique des commandes payées dans le tiroir-caisse
 Cette option transfère directement une commande payée dans le tiroir-caisse lors de son téléchargement dans le POS.
@@ -4888,7 +4888,7 @@ Envoi des bons de préparation avant paiement
 Une option permet d’envoyer automatiquement les bons de préparation avant le paiement.
 Un bouton d’envoi de service est ajouté à l’écran des paiements.
 Un appui long sur le bouton d’envoi permet d’envoyer le bon de préparation sans fermer la vente. Une option du Store permet d’afficher une fenêtre de confirmation.
-Gestion des cautions et des vidanges
+client de démonstrationon des cautions et des vidanges
 Noms de table fixes ou temporaires
 Vous pouvez attribuer un nom de table à une vente, même si elle n’est pas liée à une table réelle. Pour ajouter rapidement un nom, utilisez l’une de ces méthodes :
 Dans l’écran de vente, appuyez sur le bouton crayon à côté de l’icône de la nouvelle table.
@@ -4936,26 +4936,26 @@ Fermez les applications inutilisées.
 
 ### Ouverture des ports réseau
 _FAQ · Brouillon · HQ uniquement_
-À vérifier : Confirmer la nécessité et l’usage des ports 22/tcp, 111/tcp, 8080/tcp et 8443/tcp pour le domaine de stockage Azure indiqué. Vérifier que les adresses IP indiquées correspondent toujours aux domaines, notamment pour Azure. Préciser les protocoles et le sens des connexions pour les ports Classic 3050, 3051 et 4899. Confirmer si l’adresse locale 192.168.1.101 est une configuration imposée ou un exemple à adapter à l’installation. Mention historique Restomax Classic conservée ; vérifier son classement avant republication, sans modifier l’audience dans ce tour.
+À vérifier : Confirmer la nécessité et l’usage des ports 22/tcp, 111/tcp, 8080/tcp et 8443/tcp pour le domaine de stockage Azure indiqué. Vérifier que les adresses IP indiquées correspondent toujours aux domaines, notamment pour Azure. Préciser les protocoles et le sens des connexions pour les ports Classic 3050, 3051 et 4899. Confirmer si l’adresse locale 192.168.1.100 est une configuration imposée ou un exemple à adapter à l’installation. Mention historique Restomax Classic conservée ; vérifier son classement avant republication, sans modifier l’audience dans ce tour.
 Caisse
 Autorisez les connexions sortantes vers les serveurs nécessaires aux transferts, à la synchronisation et à l’activation des caisses Restomax. Configurez également les ports Classic indiqués pour le serveur local.
 Configuration réseau requise pour l’installation des caisses Restomax
 Lors d’une installation dans un environnement réseau sécurisé (pare-feu, réseau d’entreprise, etc.), autorisez l’accès aux serveurs suivants pour assurer le bon fonctionnement des transferts de fichiers et de l’activation des systèmes.
 1. Serveur principal POS
 Domaine : ws-pos-02.plugandpos.com
-Adresse IP : 20.105.224.5
+Adresse IP : [adresse IP publique à confirmer]
 Ports à ouvrir :
 80/tcp (HTTP)
 443/tcp (HTTPS)
 2. Serveur de licence
 Domaine : activate.restomax.com
-Adresse IP : 20.50.2.80
+Adresse IP : [adresse IP publique à confirmer]
 Ports à ouvrir :
 80/tcp (HTTP)
 443/tcp (HTTPS)
 3. Stockage Azure (transferts de fichiers et synchronisation)
 Domaine : advpeuwrdmsa.blob.core.windows.net
-Adresse IP : 52.239.143.4
+Adresse IP : [adresse IP publique à confirmer]
 Ports à ouvrir :
 22/tcp
 80/tcp (HTTP)
@@ -4968,7 +4968,7 @@ Assurez-vous que les connexions sortantes sont autorisées vers ces adresses.
 Si un filtrage par domaine est en place, privilégiez les noms de domaine plutôt que les adresses IP : ces dernières peuvent évoluer, notamment pour les services Azure.
 Effectuez l’ouverture des ports sur le pare-feu, le proxy ou le routeur, selon l’infrastructure du client.
 Ouverture des ports Classic
-Ouvrez les ports 3050, 3051 et 4899 pour le serveur à l’adresse IP 192.168.1.101.
+Ouvrez les ports 3050, 3051 et 4899 pour le serveur à l’adresse IP 192.168.1.100.
 
 ### Participer à la version bêta de Restomax app sur Android
 _FAQ · Publié · Public_
@@ -5496,7 +5496,7 @@ Configurer une adresse e-mail pour recevoir automatiquement les rapports financi
 Étapes
 Accédez à Paramètres.
 Ouvrez Poste.
-Descendez jusqu’à la section Gestion de caisse.
+Descendez jusqu’à la section client de démonstrationon de caisse.
 Cliquez sur cette section pour ouvrir l’onglet.
 Repérez le champ Email rapports.
 Renseignez l’adresse e-mail souhaitée, par exemple monadresse@mail.com.
@@ -5853,7 +5853,7 @@ _FAQ · Publié · Public_
 Activez la gestion de caisse pour compter votre argent liquide à l’ouverture et à la clôture. Suivez les mouvements pendant la journée et gérez les remises en banque.
 Activer la gestion de caisse
 Dans les paramètres de la caisse, ouvrez la section « pos ».
-Ouvrez « Gestion de caisse ».
+Ouvrez « client de démonstrationon de caisse ».
 Activez l’option « gérer la caisse ».
 À quoi servent les options ?
 Gérer la caisse : active la gestion de caisse pour le comptage des espèces.
@@ -6716,7 +6716,7 @@ Utilise l’API Spaceship Portal pour créer une clé Apple prévue pour APNs (A
 scripts/create-google-service-file-reference.rb
 Sans argument. Agit sur ios/App/App.xcodeproj. Utilise la gem xcodeproj pour ajouter GoogleService-Info.plist comme référence dans le groupe App et comme ressource dans toutes les cibles.
 scripts/check-developer-program.rb
-Sans argument. Lit APP_STORE_CONNECT_API_KEY_PATH dans l’environnement. Vérifie si provisioning_allowed vaut true (compte enterprise) ou false (compte individuel) pour l’utilisateur rvm@restomax.com. Définit la variable Azure DevOps individualAccount en conséquence.
+Sans argument. Lit APP_STORE_CONNECT_API_KEY_PATH dans l’environnement. Vérifie si provisioning_allowed vaut true (compte enterprise) ou false (compte individuel) pour l’utilisateur [compte Apple ID professionnel]. Définit la variable Azure DevOps individualAccount en conséquence.
 scripts/worker-apple.rb
 Traitement par lots de JSON séparés par des retours à la ligne sur stdin. Pour chaque entrée, se connecte à App Store Connect via Spaceship, sélectionne l’équipe et récupère l’objet application. Gère l’expiration des identifiants avec de nouvelles tentatives.
 scripts/worker-google.rb
@@ -6809,7 +6809,7 @@ Variables d’environnement et secrets
 Variable	Source	Description
 API_CLIENT_SECRET	Groupe Logins	Secret client API Restomax
 FASTLANE_PASSWORD	Groupe Logins	Mot de passe Apple ID
-FASTLANE_USER	Groupe Logins	E-mail Apple ID, généralement rvm@restomax.com
+FASTLANE_USER	Groupe Logins	E-mail Apple ID, généralement [compte Apple ID professionnel]
 FASTLANE_APPLE_APPLICATION_SPECIFIC_PASSWORD	Groupe Logins	Mot de passe d’application pour Apple 2FA
 MATCH_PASSWORD	Groupe Logins	Mot de passe de chiffrement des certificats fastlane match
 KEYSTORE_PASSWORD	Groupe Logins	Mot de passe du keystore Android
@@ -7033,7 +7033,7 @@ En option : /scanlocations.
 Débogage : /scanlocation:serial://com3.
 Sortie d’aide fournie
 RMX FDM Install
-Version 5.22.9.9
+Version [adresse IP publique à confirmer]
 **IniFile C:\FDM\rmxFDM.ini not found!
 #Params
   ISN:InstanceServiceName
@@ -7058,7 +7058,7 @@ Version 5.22.9.9
     default:serial://;netw://xxx.xxx.xxx.16*
     Locations:serial:// : scan all serial port
       votre clé : scan on COM4
-      netw://10.0.0.16*: tcp scan
+      netw://192.168.1.100*: tcp scan
       netw://x.x.x.16* : tcp scan on LAN Range
   ChgBox:SerielNr  Active[:True*|False]
 #Data Actions
@@ -7277,7 +7277,7 @@ Rentabilité, coûts actuels, etc.
 Restauration rapide (QSR)
 Heures de pointe et longueur des files : comment sont-elles gérées ?
 Erreurs de commande : fréquentes ou rares ?
-Gestion centralisée des commandes : sur place, à emporter et en livraison.
+client de démonstrationon centralisée des commandes : sur place, à emporter et en livraison.
 Transmission en cuisine : papier ou écrans ?
 Rentabilité, coûts actuels, etc.
 Identifiez aussi les contraintes : contrat en cours, intégrations indispensables, etc.
@@ -7361,7 +7361,7 @@ Les KDS disposent de notifications sonores distinctes pour :
 Un nouveau bon de production.
 Une demande de suite ou une réclamation.
 La cuisine est ainsi informée immédiatement, sans devoir surveiller constamment l’écran.
-Gestion améliorée des demandes de suite
+client de démonstrationon améliorée des demandes de suite
 Lorsqu’une demande de suite est envoyée depuis la caisse :
 Le bon concerné remonte automatiquement en haut de la liste des écrans cuisine.
 Une animation de cloche indique la priorité.
@@ -7373,7 +7373,7 @@ Meilleures performances des écrans cuisine.
 Alertes sonores pour les événements importants.
 Priorisation automatique des commandes urgentes.
 Synchronisation automatique après reconnexion.
-Gestion des stocks depuis la caisse
+client de démonstrationon des stocks depuis la caisse
 RESTOMAX 3.2.20 améliore la gestion des stocks depuis l’interface de vente. Vous pouvez enregistrer des entrées et sorties directement dans la grille de vérification des stocks, accessible depuis les matrices articles.
 Accéder à la fonctionnalité
 Effectuez un appui long sur un bouton article dans une matrice.
@@ -7395,7 +7395,7 @@ Commandes fournisseur
 Actions de correction
 Vous disposez d’une vue rapide et complète du stock avant toute modification.
 Bénéfices
-Gestion des stocks directement depuis la caisse.
+client de démonstrationon des stocks directement depuis la caisse.
 Gain de temps pour les équipes.
 Ajustement rapide en cas de rupture, de casse ou de réapprovisionnement.
 Meilleure visibilité sur le stock réel.
@@ -7922,7 +7922,7 @@ Ressources clés	Locaux à Zaventem, Corporate Village
 Personnel d’animation et de gestion
 Réseau de mentors et de partenaires
 Infrastructure technique : Internet, bureaux et salles
-Activités clés	Gestion des espaces
+Activités clés	client de démonstrationon des espaces
 Animation de la communauté
 Organisation d’événements
 Accompagnement des projets
@@ -8038,7 +8038,7 @@ Ports à ouvrir : 3050, 3051, 4899, 8701 (IZII).
 Port FDM : 8788.
 NOIP : votre clé.
 Code Wi-Fi : votre mot de passe.
-VIVAWALLET : 02.342.07.90 / Code : votre mot de passe.
+VIVAWALLET : [numéro de support Viva Wallet] / Code : votre mot de passe.
 CashDraw : 081 83 41 85.
 CCV : 057 570 570.
 World line : 02 727 88 99.
@@ -8049,7 +8049,7 @@ UrbanpOS : 02 499 02 02.
 Smartpos : 02 897 09 90.
 c:\RMAXTools\RAdmin\install.bat
 Code teamviewer : votre mot de passe.
-Tests IZIII : http://rmx-c000684.ddns.net:8701/action?action:GetArticles
+Tests IZIII : http://[hôte DDNS de l'installation]:8701/action?action:GetArticles
 
 ### Script de présentation commerciale — QSR
 _FAQ · Publié · HQ + tous les partenaires_
@@ -8173,13 +8173,13 @@ VLAN Pocket
 Lors du déploiement de Pocket avec des antennes, la création de VLAN est indispensable pour un fonctionnement optimal et pour éviter les connexions instables.
 1 VLAN MASTER pour la caisse maître
 SSID conseillé : RESTOMAX [ID_store]
-Sous-réseau : 172.29.29.0/24
-Passerelle : 172.29.29.254
+Sous-réseau : 192.168.1.100/24
+Passerelle : 192.168.1.100
 Plage DHCP : 10 – 90
 1 VLAN POCKET
 SSID conseillé : RESTOMAX [ID_store] POCKET
-Sous-réseau : 172.29.30.0/24
-Passerelle : 172.29.29.30.254
+Sous-réseau : 192.168.1.100/24
+Passerelle : 192.168.2.254
 Plage DHCP : 10 – 90
 Borne de commande
 Type	IP : 172.29.29.	Nom
@@ -8240,13 +8240,13 @@ VLAN Pocket
 Lors du déploiement de Pocket avec des antennes, la création de VLAN est indispensable pour un fonctionnement optimal et pour éviter les connexions instables.
 1 VLAN MASTER pour la caisse maître
 SSID conseillé : RESTOMAX [ID_store]
-Sous-réseau : 172.29.29.0/24
-Passerelle : 172.29.29.254
+Sous-réseau : 192.168.1.100/24
+Passerelle : 192.168.1.100
 Plage DHCP : 10 – 90
 1 VLAN POCKET
 SSID conseillé : RESTOMAX [ID_store] POCKET
-Sous-réseau : 172.29.30.0/24
-Passerelle : 172.29.29.30.254
+Sous-réseau : 192.168.1.100/24
+Passerelle : 192.168.2.254
 Plage DHCP : 10 – 90
 Borne de commande
 Type	IP : 172.29.29.	Nom
@@ -8295,7 +8295,7 @@ _FAQ · Publié · HQ + tous les partenaires_
 Retrouvez les codes fabricant par défaut et l’indication de redémarrage du terminal AXIUM RX5000.
 Terminal et pinpad AXIUM RX5000
 Une boîte de dialogue demande le Supervisor code. Sa valeur par défaut est 11223344. Elle peut être modifiée pendant Auto-Init ou à distance via TEM.
-Le terminal demande le Merchant Password, dont la valeur par défaut est 112244. Ce mot de passe est géré par le fournisseur du terminal et peut être modifié à distance par le Terminal Manager (TEM).
+Le terminal demande le Merchant Password, dont la valeur par défaut est [mot de passe communiqué par le fournisseur]. Ce mot de passe est géré par le fournisseur du terminal et peut être modifié à distance par le Terminal Manager (TEM).
 Pour redémarrer le terminal, maintenez les deux boutons suivants enfoncés :
 
 ### Vérifier l’éligibilité aux commissions trimestrielles
@@ -9302,7 +9302,7 @@ La dernière carte récapitule le type d’activité, le modèle de matrice à c
 Personnaliser transforme ce récapitulatif en éditeur :
 Modèle d'entité : copie la configuration d’une entité modèle existante, par exemple Template Horeca vierge ou Template Brasserie. Copier les options et Dupliquer les données déterminent les éléments repris.
 Types de consommation : ce que cette caisse vend, soit Sur place, À emporter et Livraison.
-Options additionnelles : Gestion des commandes permet la gestion des commandes sur cette caisse.
+Options additionnelles : client de démonstrationon des commandes permet la gestion des commandes sur cette caisse.
 À savoir : l’éditeur s’ouvre avec des cases vides, et non avec les choix du récapitulatif précochés. Ce qui reste décoché reste décoché. Fermer ramène au récapitulatif.
 Créer la licence
 Cliquez sur Créer la licence pour envoyer l’ensemble.
@@ -9334,7 +9334,7 @@ L’onglet Organisation
 Vous n’avez plus besoin de naviguer entre cinq menus différents. Une page Organisation unique regroupe les sections suivantes :
 POS, Magasins, Entités, Mon Organisation et Raisons de remise.
 Utilisez les onglets en haut de la page pour passer d’une section à l’autre.
-Gestion Print & KDS optimisée
+client de démonstrationon Print & KDS optimisée
 La gestion de vos imprimantes et de vos flux cuisine est désormais centralisée.
 Imprimantes Déportées devient Print & KDS.
 Cette page regroupe Print & KDS, Sorties (Imprimantes) et les anciens Schedules.
@@ -9750,7 +9750,7 @@ Accédez à avancé, tout en bas.
 _FAQ · Publié · Public_
 Cette mise à jour ajoute les listes de prix et améliore les médias du Store. Elle enrichit aussi les fiches articles et clients.
 Aperçu des nouveautés de la version 1.2.10
-Gestion des listes de prix.
+client de démonstrationon des listes de prix.
 Refonte de l’ajout d’images dans les médias du Store.
 Page d’historique des ventes dans l’onglet article.
 Ajout du fournisseur depuis la fiche article.
@@ -9815,10 +9815,10 @@ Logs.
 Fiches de facturation.
 Rapports dynamiques (Datawarehouse).
 Outils de configuration disponibles pour tous les utilisateurs.
-Gestion des modèles d’e-mail dans le backoffice PRO.
-Gestion des modèles de matrice à partir de la version RESTOMAX 1.2.325.
+client de démonstrationon des modèles d’e-mail dans le backoffice PRO.
+client de démonstrationon des modèles de matrice à partir de la version RESTOMAX 1.2.325.
 Action rapide pour consulter l’historique d’un produit.
-Gestion des paiements dans les ventes du backoffice PRO.
+client de démonstrationon des paiements dans les ventes du backoffice PRO.
 Nouveau menu dans l’organisation partenaire
 Une page dédiée à la gestion des licences est désormais disponible pour nos partenaires.
 Rapports dynamiques (Datawarehouse)
@@ -10103,7 +10103,7 @@ L’onglet Organisation
 Vous n’avez plus besoin de naviguer entre cinq menus différents. Une page Organisation unique regroupe les sections suivantes :
 POS, Magasins, Entités, Mon Organisation et Raisons de remise.
 Utilisez les onglets en haut de la page pour passer d’une section à l’autre.
-Gestion Print & KDS optimisée
+client de démonstrationon Print & KDS optimisée
 La gestion de vos imprimantes et de vos flux cuisine est désormais centralisée.
 Imprimantes Déportées devient Print & KDS.
 Cette page regroupe Print & KDS, Sorties (Imprimantes) et les anciens Schedules.
@@ -10283,7 +10283,7 @@ Ce type d’enregistrement fait pointer un sous-domaine vers une adresse IP.
 Ajoutez un enregistrement avec les paramètres suivants :
 Type : A.
 Nom / Host : order.
-Valeur / IP : 20.54.151.82.
+Valeur / IP : [adresse IP publique à confirmer].
 2. Ajouter un enregistrement TXT
 Ce type d’enregistrement est souvent utilisé pour la validation ou la sécurité.
 Ajoutez un enregistrement avec les paramètres suivants :
@@ -10293,7 +10293,7 @@ Valeur :
 votre clé
 Résultat attendu
 Après configuration, vous aurez :
-order.tonsite.com pointant vers 20.54.151.82.
+order.tonsite.com pointant vers [adresse IP publique à confirmer].
 Un enregistrement TXT associé pour la validation.
 
 ### Ajouter un nom de domaine
@@ -10507,7 +10507,7 @@ Cliquez sur save.
 Créer le storefront
 Ouvrez Click & Collect → Storefronts.
 Cliquez sur Create New Storefront en haut à droite.
-Dans General Tab, nommez le storefront, par exemple « Steakhouse Wavre ».
+Dans General Tab, nommez le storefront, par exemple « Restaurant Exemple ».
 Sélectionnez un modèle d’identité visuelle.
 Importez un logo carré.
 Importez un logo rectangulaire.
@@ -10601,7 +10601,7 @@ Personnalisez les composants.
 Cliquez sur Save.
 Créer le storefront
 Ouvrez Settings → Click & Collect → Storefront → Create New Storefront.
-Dans l’onglet General, renseignez le nom du storefront, par exemple « Steakhouse Wavre ».
+Dans l’onglet General, renseignez le nom du storefront, par exemple « Restaurant Exemple ».
 Sélectionnez l’identité visuelle.
 Ajoutez un logo carré.
 Ajoutez un logo rectangulaire.
@@ -10668,27 +10668,27 @@ Limitez les commandes, par exemple à 2 par créneau.
 Configurez les paramètres par canal.
 Configurer le domaine
 Enregistrements DNS à ajouter
-A → → 20.54.151.82
+A → → [adresse IP publique à confirmer]
 TXT → asuid. → clé fournie
 Exemple de sous-domaine
-order.steakhousewavre.be
+order.exemple-restaurant.be
 Exemple de domaine principal
-steakhousewavre.be
+exemple-restaurant.be
 
 ### Configurer un domaine pour Click & Collect
 _FAQ · Publié · HQ + tous les partenaires_
 Ajoutez les enregistrements DNS nécessaires, puis renseignez le domaine dans le Web Channel de votre Storefront. Vérifiez la configuration DNS si l’enregistrement du domaine affiche une erreur.
 Configurer le DNS
 Ajoutez les enregistrements DNS suivants :
-A → → 20.54.151.82
+A → → [adresse IP publique à confirmer]
 TXT → asuid. → EBDA74DBA42698B3D863E0CDAF761249E0289182F7FD310518361BC75029CDEE
-Exemple pour un sous-domaine : order.steakhousewavre.be
-A → order.steakhousewavre.be → 20.54.151.82
-TXT → asuid.order.steakhousewavre.be → EBDA74DBA42698B3D863E0CDAF761249E0289182F7FD310518361BC75029CDEE
-Exemple pour un domaine racine : steakhousewavre.be
-A → steakhousewavre.be → 20.54.151.82
-CNAME → www.steakhousewavre.be → steakhousewavre.be
-TXT → asuid.steakhousewavre.be → EBDA74DBA42698B3D863E0CDAF761249E0289182F7FD310518361BC75029CDEE
+Exemple pour un sous-domaine : order.exemple-restaurant.be
+A → order.exemple-restaurant.be → [adresse IP publique à confirmer]
+TXT → asuid.order.exemple-restaurant.be → EBDA74DBA42698B3D863E0CDAF761249E0289182F7FD310518361BC75029CDEE
+Exemple pour un domaine racine : exemple-restaurant.be
+A → exemple-restaurant.be → [adresse IP publique à confirmer]
+CNAME → www.exemple-restaurant.be → exemple-restaurant.be
+TXT → asuid.exemple-restaurant.be → EBDA74DBA42698B3D863E0CDAF761249E0289182F7FD310518361BC75029CDEE
 Ajouter le domaine dans Web Channel
 Ouvrez l’onglet Channel du Storefront.
 Ajoutez le domaine souhaité dans Web Channel s’il n’y figure pas encore.
@@ -11090,7 +11090,7 @@ Les espaces du nom du Store sont remplacés par des tirets (-).
 La langue renseignée en H2 est fr, nl ou en.
 Version V1 — Exemple
 URL générée :
-https://pairidaiza.ezordr.app/shop-1/fr/spot/2769/7
+https://exemple-restaurant.ezordr.app/shop-1/fr/spot/2769/7
 Correspondance des éléments :
 shop-1 : nom du storefront ;
 2769 : identifiant du plan de salle ;
@@ -11506,16 +11506,16 @@ Activez l’annulation en ligne.
 Configurez les messages.
 Page de réservation et widget
 Ouvrez l’onglet Landingpage & Widget.
-Vous pouvez utiliser un domaine Restomax, par exemple chezannie.book.restomax.com, ou un domaine personnalisé, par exemple book.chezannie.be.
+Vous pouvez utiliser un domaine Restomax, par exemple restaurant-exemple.book.restomax.com, ou un domaine personnalisé, par exemple book.exemple-restaurant.be.
 Pour le widget, un script est à intégrer dans le site.
 Configuration DNS pour un domaine personnalisé
-Ajoutez un enregistrement A vers 20.31.58.56.
+Ajoutez un enregistrement A vers [adresse IP publique à confirmer].
 Ajoutez un enregistrement TXT avec la clé fournie.
 Exemples :
-chezannie.be → A + TXT
-book.chezannie.be → A + TXT
+exemple-restaurant.be → A + TXT
+book.exemple-restaurant.be → A + TXT
 Envoyez le domaine à un développeur pour activation.
-Si le client possède déjà un domaine, il doit créer un sous-domaine pour la configuration, par exemple book.chezannie.be. S’il ne possède pas de domaine, le vendeur peut en créer un.
+Si le client possède déjà un domaine, il doit créer un sous-domaine pour la configuration, par exemple book.exemple-restaurant.be. S’il ne possède pas de domaine, le vendeur peut en créer un.
 Créer un modèle d’identité visuelle
 Ouvrez Settings.
 Ouvrez Click & Collect.
@@ -11596,19 +11596,19 @@ Activez l’annulation en ligne si vous souhaitez l’autoriser.
 Configurez les différents messages selon vos besoins.
 Le client peut annuler via le lien de l’e-mail reçu. La source conditionne cette possibilité au délai d’annulation maximal, mais le sens exact de cette condition doit être confirmé.
 Configurer le widget ou la page de destination
-Dans l’onglet Landingpage & Widget, vous pouvez connecter 2 domaines : un domaine interne Restomax, par exemple chezannie.book.restomax.com, et un domaine personnalisé, par exemple book.chezannie.be.
+Dans l’onglet Landingpage & Widget, vous pouvez connecter 2 domaines : un domaine interne Restomax, par exemple restaurant-exemple.book.restomax.com, et un domaine personnalisé, par exemple book.exemple-restaurant.be.
 Le domaine pointe vers une page de destination contenant des informations générales et l’outil de réservation.
 Si le restaurant souhaite intégrer un widget à son site, il peut insérer le Script Snippet fourni en bas de page dans le HEAD de son site. Cette opération nécessite des connaissances techniques.
 Faire pointer un nom de domaine
 Pour utiliser votre propre URL, effectuez les modifications DNS suivantes :
-Ajoutez un enregistrement A pour votre sous-domaine ou domaine, avec la valeur 20.31.58.56.
+Ajoutez un enregistrement A pour votre sous-domaine ou domaine, avec la valeur [adresse IP publique à confirmer].
 Ajoutez un enregistrement TXT pour asuid. suivi de votre sous-domaine ou domaine, avec la valeur 95358C318CA9B92C23B4FEC02317D39BEF47FDB6A8F05010C6B73A8BC98EF479.
-Exemple pour chezannie.be :
-A → chezannie.be → 20.31.58.56
-TXT → asuid.chezannie.be → 95358C318CA9B92C23B4FEC02317D39BEF47FDB6A8F05010C6B73A8BC98EF479
-Exemple pour book.chezannie.be :
-A → book.chezannie.be → 20.31.58.56
-TXT → asuid.book.chezannie.be → 95358C318CA9B92C23B4FEC02317D39BEF47FDB6A8F05010C6B73A8BC98EF479
+Exemple pour exemple-restaurant.be :
+A → exemple-restaurant.be → [adresse IP publique à confirmer]
+TXT → asuid.exemple-restaurant.be → 95358C318CA9B92C23B4FEC02317D39BEF47FDB6A8F05010C6B73A8BC98EF479
+Exemple pour book.exemple-restaurant.be :
+A → book.exemple-restaurant.be → [adresse IP publique à confirmer]
+TXT → asuid.book.exemple-restaurant.be → 95358C318CA9B92C23B4FEC02317D39BEF47FDB6A8F05010C6B73A8BC98EF479
 Envoyez le domaine configuré par e-mail à un développeur ou à un product owner pour qu’il soit ajouté manuellement au système.
 L’automatisation de cette étape est en cours.
 Créer un modèle de marque
@@ -12304,7 +12304,7 @@ Les KDS disposent de notifications sonores distinctes pour :
 Un nouveau bon de production.
 Une demande de suite ou une réclamation.
 La cuisine est ainsi informée immédiatement, sans devoir surveiller constamment l’écran.
-Gestion améliorée des demandes de suite
+client de démonstrationon améliorée des demandes de suite
 Lorsqu’une demande de suite est envoyée depuis la caisse :
 Le bon concerné remonte automatiquement en haut de la liste des écrans cuisine.
 Une animation de cloche indique la priorité.
@@ -12558,12 +12558,12 @@ Centraliser la gestion des produits et des clients.
 Offrir un reporting complet dans Restomax grâce à la remontée des ventes.
 Optimiser les échanges avec les API et les webhooks.
 3. Fonctionnalités principales
-3.1 Gestion des clients
+3.1 client de démonstrationon des clients
 Création de clients dans Restomax et synchronisation vers Restomax.
 Création de clients dans Restomax et synchronisation vers Restomax.
 Modification dans l’un ou l’autre système avec mise à jour automatique.
 Synchronisation en quelques secondes.
-3.2 Gestion des produits
+3.2 client de démonstrationon des produits
 Création dans Restomax POS et synchronisation vers Restomax.
 Création dans Restomax et synchronisation vers Restomax POS.
 Modification dans l’un ou l’autre système avec mise à jour automatique.

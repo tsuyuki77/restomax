@@ -2,12 +2,12 @@
 
 Où : backoffice.restomax.com > Paramètres > Organisation > onglets **POS** / **Stores** / **Entités** > crayon de la ligne. Les sections sont des accordéons ; tout est déjà dans la page (lecture rapide possible par JS : `.pos-edition-dialog .p-accordion-tab` → `.bo-formline`, switch = `.p-inputswitch-checked`, liste = `.p-dropdown-label`).
 Fermer avec **Annuler** (jamais Sauver / Envoyer la configuration sans accord).
-Exemple relevé : POS [MASQUÉ] « Kob-01 » (borne Delhaize Kobbegem, Android 4.2.36, layout kiosk portrait), store [MASQUÉ] Kobbegem, entité [MASQUÉ] Delhaize. Les valeurs sont celles de ce client, la STRUCTURE est la même partout.
+Exemple relevé : POS [MASQUÉ] « Kob-01 » (borne client de démonstration, Android 4.2.36, layout kiosk portrait), store [MASQUÉ] store de démonstration, entité [MASQUÉ] client de démonstration. Les valeurs sont celles de ce client, la STRUCTURE est la même partout.
 Correspondance caisse ↔ BO : la plupart des réglages de « Paramètres > Pos » sur la caisse (Configuration du POS, Matrice, imprimantes, affichage client, balance…) se retrouvent ici sous POS > crayon, répartis en : Layout générale, Tables, Layout matrices, Configuration générale, Paiements, Clôture, Production, Commandes, Book/Réservations, Informations techniques, Licenses, Freedelity, Kiosk, Autres (Bonsai, Click&collect, File d'attente), Fonctionnalités BETA ; onglet **Matériel** : Imprimante ticket, étiquettes, étiquettes DLC, résumé de commande, Affichage client, Lecteur Eid, **Monnayeurs**, Lecteur NFC, Balance Aviator 7000, **Configuration terminal de paiement**, Options pocket hors ligne, Autres.
 
 Points utiles repérés :
 - Ports par défaut : imprimantes **9100**, affichage client **6001**, balance Aviator **5555**, Freedelity **9005**, terminal **Yomani 9000**.
-- Arrondi espèces : réglage **Entité > Gestion de l'arrondi** (ON chez Delhaize).
+- Arrondi espèces : réglage **Entité > client de démonstrationon de l'arrondi** (ON chez client de démonstration).
 - Email du rapport Z : POS > Clôture « Email rapport Z » et Store > Clôture « Email rapport Z » / « Email factures ».
 - Clôture auto : Store > Clôture « Activer la clôture automatique » + heure.
 - Gérer la caisse (monnayeur) : POS > Clôture « Gérer la caisse » + Montant (voir procedure-backoffice.md pour Glory).
@@ -46,7 +46,7 @@ Points utiles repérés :
 - Gérer la caisse : off · Montant : "0" · Comptage manuel : off · Impression automatique du rapport Z à la clôture : ON · Email rapport Z · Afficher détail CA sur rapport X et Z : ON · Impression du rapport financier étendu à la clôture de caisse : ON
 
 ## Production
-- Gestion des impressions de dispatch dans une file d'impression : off · Mode de gestion des lignes : [Rank] · Activer la création des tuiles Kitchen : off · … au téléchargement de la commande : off · Mode d'affichage : [Kanban] · Limite d'affichage des bons de productions futurs (min) : "0" · Warning temps de production dépassée (min) : "10" · Vue en mode regroupé : ON · Supprimer les rangs sur les commandes à livrer : off · Vue rang/séparation optimisée : off · Regrouper article identique sur ticket envois cuisine : ON
+- client de démonstrationon des impressions de dispatch dans une file d'impression : off · Mode de gestion des lignes : [Rank] · Activer la création des tuiles Kitchen : off · … au téléchargement de la commande : off · Mode d'affichage : [Kanban] · Limite d'affichage des bons de productions futurs (min) : "0" · Warning temps de production dépassée (min) : "10" · Vue en mode regroupé : ON · Supprimer les rangs sur les commandes à livrer : off · Vue rang/séparation optimisée : off · Regrouper article identique sur ticket envois cuisine : ON
 
 ## Commandes
 - Module de commande : off · Téléchargement des commandes : off · Notification nouvelle commande : [None] · Imprimer commandes téléchargées : off · Impression ticket de préparation à partir de la commande téléchargée : off · Transfert automatique des commandes payées / non payées en préparation : off · Préfix numéro de commande
@@ -134,7 +134,7 @@ Points utiles repérés :
 # ENTITÉ
 
 ## Informations
-- ID · Actif · Nom · Email · Pays · Devise "EUR (€)" · N° TVA · Iban · BIC/SWIFT · Recherche article automatique : ON · Recherche client automatique : ON · Article TRAVAIL IN / OUT · Article générique comptable · Gestion de l'arrondi : ON · Forcer prix · Module de régimes TVA avancés · Édition factures caisses · Termes de paiement
+- ID · Actif · Nom · Email · Pays · Devise "EUR (€)" · N° TVA · Iban · BIC/SWIFT · Recherche article automatique : ON · Recherche client automatique : ON · Article TRAVAIL IN / OUT · Article générique comptable · client de démonstrationon de l'arrondi : ON · Forcer prix · Module de régimes TVA avancés · Édition factures caisses · Termes de paiement
 
 ## Facturation
 - Centraliser la facturation pour l'entité · Émetteur légal (store)

@@ -1,13 +1,13 @@
-# Rapports du back-office (Dashboard) – relevé du 08/12/2026 sur KDEORGA (v2.13.5), complété sur une org multi-stores avec données (consultation seule)
+# Rapports du back-office (Dashboard) – relevé du 08/12/2026 sur organisation de démonstration (v2.13.5), complété sur une org multi-stores avec données (consultation seule)
 
 Accès : back-office > icône Dashboard (/fr/dashboard/...). URL directe : `https://backoffice.restomax.com/fr/dashboard/<chemin>` (L = `listing/<id>`, D = `datawarehouse/<id>`).
 
 ## Fonctionnement commun
 - **Période** en haut à droite (date début → date fin) + **Rafraîchir**. Les heures d'ouverture des magasins servent de bornes (une journée = ouverture → ouverture suivante).
-- Sélecteurs **Entité / Store** en haut à gauche (partagés avec la session de Kilian).
+- Sélecteurs **Entité / Store** en haut à gauche (partagés avec la session du responsable).
 - **Listings (L)** : tableau triable, filtre texte sous chaque colonne, bouton « Téléchargez le XLSX » (export = téléchargement, demander avant). Certains n'affichent leurs colonnes que s'il y a des données (marqués *colonnes non relevées*).
 - **Rapports dynamiques (D)** : tableau croisé (pivot) : glisser les champs en lignes / colonnes / données, « Personnaliser mon rapport ». Ne PAS cliquer « Save », « Save as » ni « Save default layout » sans accord (modifie le modèle pour tous).
-- KDEORGA = org démo sans ventes : rapports vides. Colonnes relevées sur les en-têtes, complétées sur une org client avec données.
+- organisation de démonstration = org démo sans ventes : rapports vides. Colonnes relevées sur les en-têtes, complétées sur une org client avec données.
 - **Période par défaut = aujourd'hui** : chaque rechargement de page remet la période sur le jour. Raccourcis du sélecteur : Aujourd'hui, Hier, Semaine, Semaine précédente, 7 derniers jours, Mois, Mois précédent, 30 derniers jours, Trimestre, Dernier trimestre, Semestre, Année civile, Année civile précédente, 365 derniers jours, ou Personnalisée (2 calendriers). Changer la période ne modifie rien chez le client.
 - **Rapports lourds** : sur une org multi-stores, une semaine de listing détaillé (ex. Facturation et paiements) peut figer ou faire planter l'onglet Chrome. Commencer par une journée ou un seul store, puis élargir.
 - Rapports « pivot » : une colonne par utilisateur, famille, store ou mois (Par utilisateur, Pointages, Par famille, L266, L267, L313, L292, L361, L364). Le nombre de colonnes dépend des données.
@@ -21,7 +21,7 @@ Accès : back-office > icône Dashboard (/fr/dashboard/...). URL directe : `http
 | Retrouver un ticket précis | 01 > Tickets (L228) ou Tickets détaillés (L229) ; 10 > Visu détaillé V2 (L407) |
 | Paiement carte / terminal / transaction | 02 > Paiements détaillés (L273), Liste des transactions numérique (L290) |
 | Rendu cash sur paiement carte | 02 > L329 (par Z) / L331 (par ticket) |
-| Écart de caisse, fond de caisse, Glory | 03 > Gestion de caisse (L252) ; Cash In/Out (L253) |
+| Écart de caisse, fond de caisse, Glory | 03 > client de démonstrationon de caisse (L252) ; Cash In/Out (L253) |
 | Caisse pas clôturée | 03 > Caisses non clôturées (L259) |
 | Annulations, lignes supprimées, vol | 10 > Tracer lines (L251), Tracer documents (L260), annulation après PROFORMA (L311/L312) |
 | Remises | 10 > Remises par caissier (L381), par jour/Z (L380), par raison (L382), détaillées (L241) |
@@ -107,7 +107,7 @@ Accès : back-office > icône Dashboard (/fr/dashboard/...). URL directe : `http
 - Rendu cash sur paiement électronique / Ticket (L331) : Store, Date, Journal, N°, Total TVAC, Rendu cash, Total carte
 
 ## 03. Caisses
-- Gestion de caisse (L252) : Store, Date clôture, POS, Type, Montant fixé, Z, Montant ouverture / fermeture + erreurs et messages, Montant remise en banque
+- client de démonstrationon de caisse (L252) : Store, Date clôture, POS, Type, Montant fixé, Z, Montant ouverture / fermeture + erreurs et messages, Montant remise en banque
 - Cash In/Out (L253) : Store, POS, Z, Type, Date, Montant, Note
 - Caisses non clôturées (L259) : Store, POS, Ticket, Date, Total, Utilisateur, Type, Montant
 

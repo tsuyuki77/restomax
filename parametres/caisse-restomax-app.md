@@ -1,9 +1,9 @@
 # Paramètres d'une caisse Restomax app (relevé le 03/12/2026)
 
-Source : caisse de test [MASQUÉ] – MASTER2, Restomax app v4.2.52 (patch 1, API v8), Android 14, via TeamViewer WebClient (onglet Chrome partagé par Kilian). Relevé en lecture seule, rien modifié.
+Source : caisse de test [MASQUÉ] – [environnement de test], Restomax app v4.2.52 (patch 1, API v8), Android 14, via TeamViewer WebClient (onglet Chrome partagé par un utilisateur autorisé). Relevé en lecture seule, rien modifié.
 
 ## Accès à distance (TeamViewer WebClient)
-- Kilian ouvre la session TeamViewer dans Chrome et met l'onglet dans le groupe de Claude.
+- L'utilisateur autorisé ouvre la session TeamViewer dans Chrome et met l'onglet dans le groupe de travail autorisé.
 - Clic : le premier clic donne parfois seulement le focus, refaire le clic.
 - Défilement : la molette fonctionne dans les panneaux de paramètres (≈ 130 px par 10 crans) ; le glisser fonctionne dans le menu de gauche.
 - Attention : après un défilement, l'écran distant se redessine avec un léger retard → reprendre une capture avant de cliquer (un clic est tombé sur la mauvaise section le 03/12, sans conséquence).
@@ -15,7 +15,7 @@ Source : caisse de test [MASQUÉ] – MASTER2, Restomax app v4.2.52 (patch 1, AP
 - Gauche : catégories (matrice). Centre : articles. Droite : pavé numérique, ticket, À emporter / Livraison.
 - Bas : Chercher, Quantité, Prix, Remise, Propositions, Autres actions.
 - **Autres actions** : Vente (annuler toutes les lignes, annuler ticket, ouvrir tiroir caisse, réimprimer bons de préparation) · Client et fidélité (adresse de livraison) · Mouvements (entrée cash, cash out, retour articles) · Transferts et stock (rentrée et sortie de stock, transfert/réappro, dashboard des transferts) · Options en haut : vue par rang, articles groupés, lignes annulées, process en cours.
-- Barre d'état en bas : n° POS – nom ([MASQUÉ] – MASTER2), Wi-Fi, IP, Android, version, drapeau langue, statuts FDM/synchro, heure.
+- Barre d'état en bas : n° POS – nom ([MASQUÉ] – [environnement de test]), Wi-Fi, IP, Android, version, drapeau langue, statuts FDM/synchro, heure.
 
 ## Menu Paramètres
 - **Stats & Synchro** : Tableau de bord · Synchro · Lock · Tracer · Liste des tickets · Liste des stock IN/OUT
@@ -23,7 +23,7 @@ Source : caisse de test [MASQUÉ] – MASTER2, Restomax app v4.2.52 (patch 1, AP
 - **Gestion** : Utilisateurs · Clients · Plan de salle · Postes d'impression · Sorties · Layout d'impression · Rang · Remise · Raison remise · Raison de retour · Paiement libre · Unités de mesure · Consommations · Filtres
 - **Paramètres** : Pos · Magasin · Entité · Journal · Licence
 - **Outils** : Logs · URL · Mises à jour
-- En bas : utilisateur connecté (KDE).
+- En bas : utilisateur connecté (compte autorisé).
 
 ### Synchro
 - Bouton « Téléchargement différentiel » ; « Reset date synchro… » (ne pas utiliser sans accord).

@@ -1,8 +1,10 @@
 # Restomax – base de connaissances CX
 
-Base de connaissances de l'équipe Customer Experience (Kilian Dekens, Team Leader CX). Copie du projet Claude « Restomax », nettoyée des données sensibles (e-mails et téléphones clients, codes licence, IP, n° TVA, IDs internes).
+Base de connaissances opérationnelle de l'équipe Customer Experience. Copie de travail du projet « Restomax ».
 
-> Dépôt **privé**. Ne jamais y mettre de mot de passe, PIN, clé API, token ni donnée client nominative.
+> Avant toute publication, vérifier les données clients, coordonnées nominatives, identifiants, adresses IP de production et informations internes. Un dépôt public ne doit contenir aucun secret, PIN, clé API, token ni donnée personnelle ou client identifiable.
+
+> Dépôt de documentation. Vérifier son niveau de visibilité avant publication.
 
 ## Sommaire
 
@@ -36,8 +38,8 @@ Base de connaissances de l'équipe Customer Experience (Kilian Dekens, Team Lead
 ### Racine
 | Fichier | Sujet |
 |---|---|
-| [apprentissages.md](apprentissages.md) | Règles de travail et erreurs à ne pas refaire |
-| [contexte.md](contexte.md) | Contexte, règles de travail, timesheets, signature, Teams |
+| [apprentissages.md](apprentissages.md) | Principes de travail et points de vigilance |
+| [contexte.md](contexte.md) | Organisation et règles générales de travail |
 
 ## Mettre à jour
 1. Modifier le fichier concerné (un sujet = un fichier, en français).

@@ -20,7 +20,7 @@ Texte de référence à réutiliser dans les réponses aux clients horeca qui po
 - La caisse ET la boîte noire doivent être certifiées « SCE 2.0 ». RESTOMAX et la boîte noire fournie par Restomax le sont.
 - Migration = remplacement de la boîte noire actuelle par un modèle SCE 2.0 + intervention de nos techniciens (sur place ou à distance) pour la mise en service.
 
-## Texte type (vouvoiement ; adapter en tutoiement si Kilian tutoie le client)
+## Texte type (vouvoiement ; adapter en tutoiement si le responsable tutoie le client)
 
 > Pour rappel, l'arrêté royal publié le 3 juin 2026 rend le SCE 2.0 obligatoire depuis le 1er juillet 2026 pour les nouveaux établissements horeca. Les établissements déjà équipés, comme le vôtre, disposent d'un délai qui dépend de la date d'achat de la caisse la plus récente enregistrée dans votre dossier SCE :
 > - caisse achetée avant le 1er janvier 2018 : au plus tard le 1er juillet 2027 ;

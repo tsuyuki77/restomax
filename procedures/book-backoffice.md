@@ -1,4 +1,4 @@
-# Restomax Book (réservations) dans le back-office (relevé le 03/12/2026 sur KDEORGA)
+# Restomax Book (réservations) dans le back-office (relevé le 03/12/2026 sur organisation de démonstration)
 
 Lecture seule. Menu Booking (sélecteur de store en haut du menu, à choisir d'abord) :
 | Écran | URL | Rôle |

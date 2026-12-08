@@ -1,6 +1,6 @@
 # Formules d'assistance Restomax (Silver / Gold / Platinium)
 
-Source : Kilian, 02/12/2026. Deux grilles coexistent :
+Source : le responsable, 02/12/2026. Deux grilles coexistent :
 - **Grille actuelle** : Silver et Gold.
 - **Anciennes formules (contrat type v4_2016)** : Bronze, Silver, Gold+, Platinium+. Encore présentes dans les vieux contrats clients (ex. Wégimont).
 
