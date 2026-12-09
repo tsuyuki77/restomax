@@ -1,0 +1,16 @@
+Depuis versiion 1.2.125
+ 
+faire un backup local et ftp
+ 
+Installer les versions dans l'ordre 
+lancer Restomax après chaque étape
+ 
+1) 1.2.318 apk
+ 
+2) 1.2.359 apk
+ 
+3) 1.2.398 apk
+ 
+4) 2.0.34 apk
+ 
+5) last version apk ou play store
