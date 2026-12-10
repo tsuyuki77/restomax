@@ -19,6 +19,7 @@ Base de connaissances opérationnelle de l'équipe Customer Experience. Copie de
 | [book-backoffice.md](procedures/book-backoffice.md) | Restomax Book (réservations) |
 | [click-and-collect-backoffice.md](procedures/click-and-collect-backoffice.md) | Click & Collect |
 | [rapports-backoffice.md](procedures/rapports-backoffice.md) | Tous les rapports du Dashboard : où trouver quelle info, colonnes |
+| [configuration-routeur.md](procedures/configuration-routeur.md) | Routeur ER605 : Wi-Fi (RMAX + Store ID), DHCP, réservation IP, ports |
 
 ### parametres/
 | Fichier | Sujet |
