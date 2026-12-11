@@ -20,7 +20,7 @@ Identifiants standards de l'ER605 : voir `Network standards.pdf`.
 - Plage d'adresses : 172.29.29.10 à 172.29.29.90
 - Durée de bail : 120 minutes
 - Passerelle : 172.29.29.254
-- DNS primaire 1.1.1.1, DNS secondaire 8.8.8.8
+- DNS primaire 8.8.8.8, DNS secondaire 8.8.4.4
 
 Une caisse correctement connectée affiche une IP en 172.29.29.xx et un symbole Wi-Fi vert. « No-IP » ou une autre plage = la caisse ne passe pas par le routeur Restomax.
 
